@@ -27,7 +27,7 @@ int main(int argc, char *argv[])
  switch (argc)
  {
   case 1:
-  puts("You must give a drive letter as the command-line argument!");
+  show_error("You must give a drive letter as the command-line argument!");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
   break;
   case 2:
@@ -44,8 +44,8 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("FAST WIPER 1.6.8");
- puts("The free space wiping tool by Popov Evgeniy Alekseyevich, 2016-2026 years");
+ puts("FAST WIPER 1.6.9");
+ puts("The free space wiping tool by Popov Evgeniy Alekseyevich, 2016-2027 years");
  puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
  putchar('\n');
 }
